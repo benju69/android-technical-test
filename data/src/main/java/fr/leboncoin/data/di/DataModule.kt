@@ -1,6 +1,5 @@
 package fr.leboncoin.data.di
 
-import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFactory
 import fr.leboncoin.data.BuildConfig
 import fr.leboncoin.data.network.api.AlbumApiService
 import kotlinx.serialization.json.Json
@@ -14,6 +13,7 @@ import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.components.SingletonComponent
+import retrofit2.converter.kotlinx.serialization.asConverterFactory
 
 /**
  * Network graph of the data module, installed in the app-wide singleton scope.
